@@ -1,0 +1,224 @@
+.page {
+  min-height: 100vh;
+  padding: 24px;
+  background: radial-gradient(circle at 0% 0%, rgba(26, 92, 82, 0.12), transparent 35%),
+    radial-gradient(circle at 100% 20%, rgba(18, 58, 89, 0.12), transparent 30%),
+    #f4f7fb;
+}
+
+.shell {
+  width: min(1200px, 100%);
+  margin: 0 auto;
+  display: grid;
+  gap: 18px;
+}
+
+.header {
+  background: #ffffff;
+  border: 1px solid #dce5ee;
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h1 {
+  font-size: 28px;
+  color: #123a59;
+}
+
+.header p {
+  margin-top: 6px;
+  color: #4a5b6b;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dce5ee;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card h2 {
+  color: #123a59;
+  margin-bottom: 12px;
+}
+
+.form,
+.formColumn {
+  display: grid;
+  gap: 10px;
+}
+
+.form label {
+  display: grid;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.formRow input,
+.form input,
+.formColumn input,
+.formColumn textarea,
+.quoteForm input {
+  width: 100%;
+  border: 1px solid #c7d6e4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.formRow button,
+.form button,
+.formColumn button,
+.quoteForm button,
+.secondaryButton,
+.listButton,
+.activeListButton {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 10px 14px;
+  background: #155b85;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.secondaryButton {
+  background: #f6f8fb;
+  border-color: #ccd9e5;
+  color: #153f5b;
+}
+
+.resultColumns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.list {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.listButton,
+.activeListButton {
+  width: 100%;
+  text-align: left;
+  display: grid;
+  gap: 4px;
+  background: #f2f7fb;
+  color: #153f5b;
+  border-color: #d5e1ec;
+}
+
+.activeListButton {
+  border-color: #155b85;
+  background: #e3f1fb;
+}
+
+.companyItem {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #d5e1ec;
+  background: #f8fbff;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.subCard {
+  margin-top: 16px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid #dce5ee;
+  background: #fcfdff;
+}
+
+.customerMeta {
+  padding: 12px;
+  border-radius: 12px;
+  background: #f2f7fb;
+  border: 1px solid #d5e1ec;
+  display: grid;
+  gap: 4px;
+}
+
+.quoteForm {
+  display: grid;
+  grid-template-columns: 2fr 100px 130px 2fr auto;
+  gap: 10px;
+  margin-top: 10px;
+  margin-bottom: 14px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th,
+.table td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e3ebf2;
+  text-align: left;
+  font-size: 13px;
+}
+
+.activityList {
+  list-style: none;
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.activityList li {
+  border: 1px solid #dce5ee;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px;
+  display: grid;
+  gap: 4px;
+}
+
+.activityList span {
+  font-size: 12px;
+  color: #4a5b6b;
+}
+
+.error {
+  color: #b42318;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .page {
+    padding: 14px;
+  }
+
+  .resultColumns,
+  .grid,
+  .quoteForm,
+  .header {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    gap: 12px;
+    align-items: flex-start;
+  }
+}
